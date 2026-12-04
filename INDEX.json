@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e152-compounding-code-2026-11-23",
+  "seal": "OMEGA-000000083",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:13:35Z",
+  "sealed_merkle_root": "97fd1dc619a50efc1dd08a0f89ad408df552c6dc297f58ea97e52ae378e9256a",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]

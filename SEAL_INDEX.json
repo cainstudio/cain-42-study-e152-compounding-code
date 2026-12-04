@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e152-compounding-code-2026-11-23": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e152-compounding-code-2026-11-23/",
+   "decision_id": "fd_22ec0c29c85540a68b2750d6",
+   "ip_flagged": 0,
+   "merkle_root": "97fd1dc619a50efc1dd08a0f89ad408df552c6dc297f58ea97e52ae378e9256a",
+   "seal_label": "OMEGA-000000083",
+   "seal_number": 83,
+   "sealed_at": "2026-11-23T21:13:35Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e152_offline.py: exit 0 \u00b7 22/22 checks passed"
+  }
+ }
+}
